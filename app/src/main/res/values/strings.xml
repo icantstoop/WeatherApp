@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">WeatherApp3</string>
+    <string name="city">Город</string>
+    <string name="athor">Авторы</string>
+    <string name="backWeather">Узнать погоду</string>
+    <string name="selectCity">Выберите свой город</string>
+    <string name="lowInfo">ЖЕЛАЕМ ВАМ ХОРОШЕГО ДНЯ</string>
+    <string name="backmain">Вернуться</string>
+</resources>

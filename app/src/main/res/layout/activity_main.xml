@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorPrimary"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/logo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="100sp"
+        android:fontFamily="@font/lato_bold"
+        android:textAlignment="center"
+        android:textColor="@color/textColor"
+        android:textSize="40sp" />
+
+    <Button
+        android:id="@+id/cityButton"
+        android:layout_width="110sp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="300sp"
+        android:layout_marginTop="0sp"
+        android:fontFamily="@font/lato"
+        android:onClick="startCityActivity"
+        android:text="@string/city" />
+
+    <Button
+        android:id="@+id/athorButton"
+        android:layout_width="110sp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="2sp"
+        android:layout_marginTop="0sp"
+        android:fontFamily="@font/lato"
+        android:onClick="startAthorActivity"
+        android:text="@string/athor" />
+
+
+    <TextView
+        android:id="@+id/result_info"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="320sp"
+        android:fontFamily="@font/lato_bold"
+        android:textAlignment="center"
+        android:textColor="@color/textColor"
+        android:textSize="65sp" />
+
+    <TextView
+        android:id="@+id/result_info2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/lato_bold"
+        android:layout_marginTop="440sp"
+        android:textAlignment="center"
+        android:textColor="@color/textColor"
+        android:textSize="42sp" />
+
+    <TextView
+        android:id="@+id/result_info3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="500sp"
+        android:fontFamily="@font/lato"
+        android:textAlignment="center"
+        android:textColor="@color/textColor"
+        android:textSize="35sp" />
+
+    <TextView
+        android:id="@+id/low_info4"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="670sp"
+        android:fontFamily="@font/lato_italic"
+        android:text="@string/lowInfo"
+        android:textAlignment="center"
+        android:textColor="@color/textColor"
+        android:textSize="35sp" />
+
+</RelativeLayout>
