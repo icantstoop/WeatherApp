@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorPrimary"
+    tools:context=".Athor">
+
+
+
+
+    <TextView
+        android:id="@+id/firstname"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="170sp"
+        android:layout_marginLeft="180sp"
+        android:fontFamily="@font/lato_bold"
+        android:textAlignment="center"
+        android:textColor="@color/white"
+        android:textSize="31sp"
+        android:text="Юханова Виктория Андреевна"/>
+
+
+    <ImageView
+        android:id="@+id/imageView4"
+        android:layout_width="160dp"
+        android:layout_height="160dp"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="150dp"
+        android:scaleType="centerCrop"
+        android:background="@drawable/circle_bg"
+        android:clipToOutline="true"
+        app:srcCompat="@drawable/viktory" />
+
+    <TextView
+        android:id="@+id/firstname"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="390sp"
+        android:layout_marginRight="180sp"
+        android:fontFamily="@font/lato_bold"
+        android:textAlignment="center"
+        android:textColor="@color/white"
+        android:textSize="31sp"
+        android:text="Жихарев Кирилл Владимирович"/>
+
+    <ImageView
+        android:id="@+id/imageView5"
+        android:layout_width="160dp"
+        android:layout_height="160dp"
+        android:layout_marginLeft="230dp"
+        android:layout_marginTop="370dp"
+        android:scaleType="centerCrop"
+        android:background="@drawable/circle_bg"
+        android:clipToOutline="true"
+        app:srcCompat="@drawable/pig" />
+
+    <Button
+        android:id="@+id/button"
+        android:layout_width="match_parent"
+        android:layout_height="59dp"
+        android:layout_marginLeft="0sp"
+        android:layout_marginTop="800sp"
+        android:layout_marginRight="0sp"
+        android:onClick="returnMainActivity"
+        android:text="@string/backmain"
+        android:textSize="18sp"/>
+
+
+
+</RelativeLayout>
